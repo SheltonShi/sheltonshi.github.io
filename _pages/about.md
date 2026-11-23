@@ -57,15 +57,15 @@ Moreover, Youkun Shi co-founded Whitzard, a CTF team at Fudan University, and se
   Ziao Li<sup>\*</sup>, <span style="color:blue">Youkun Shi<sup>\*</sup></span>, Jiarun Dai, Yuanhao Li, Fengyu Liu, Yi Xu, Lei Zhang, Yuan Zhang (*\* co-first authors*).  
   In *Proceedings of 48th IEEE Symposium on Security and Privacy (S&P)*, May 2027.   
 
-1. `ACM CCS'26` **VUnitFuzz: Decoupling PHP Sink Verification from Monolithic Execution for Taint-Style Vulnerability Detection** [<span class="pdf">PDF</span>]()   
+1. `ACM CCS'26` **VUnitFuzz: Decoupling PHP Sink Verification from Monolithic Execution for Taint-Style Vulnerability Detection** [<span class="pdf">PDF</span>](/papers/VUnitFuzz-ccs26.pdf)   
   <span style="color:blue">Youkun Shi</span>, Yuan Zhang, Tianhao Bai, Jiarun Dai, Fengyu Liu, Xiapu Luo.    
   In *Proceedings of the 33rd ACM Conference on Computer and Communications Security (CCS)*, November 2026.   
 
-1. `ACM CCS'26` **PHPBench: Automated Generation of Verifiable and Hierarchical Benchmarks for PHP Web Fuzzing** [<span class="pdf">PDF</span>]()   
+1. `ACM CCS'26` **PHPBench: Automated Generation of Verifiable and Hierarchical Benchmarks for PHP Web Fuzzing** [<span class="pdf">PDF</span>](/papers/PHPBench-ccs26.pdf)   
   <span style="color:blue">Youkun Shi</span>, Yuan Zhang, Lei Zhang, Jiarun Dai, Tianhao Bai, Fengyu Liu, Bocheng Xiang, Xiapu Luo, Min Yang.    
   In *Proceedings of the 33rd ACM Conference on Computer and Communications Security (CCS)*, November 2026.   
 
-1. `ACM CCS'26` **Reproducing Web Application Vulnerabilities with Patch-Guided Routing Inference and Sink Exploration** [<span class="pdf">PDF</span>]()    
+1. `ACM CCS'26` **Reproducing Web Application Vulnerabilities with Patch-Guided Routing Inference and Sink Exploration** [<span class="pdf">PDF</span>](/papers/P2PGen-ccs26.pdf)    
   <span style="color:blue">Youkun Shi</span>, Yuan Zhang, Feng Xue, Jiarun Dai, Lei Zhang, Fengyu Liu, Bocheng Xiang, Xiapu Luo.    
   In *Proceedings of the 33rd ACM Conference on Computer and Communications Security (CCS)*, November 2026.   
 
@@ -117,11 +117,11 @@ Moreover, Youkun Shi co-founded Whitzard, a CTF team at Fudan University, and se
   Zihan Lin, Yuan Zhang, Letian Yuan, Guangliang Yang, <span style="color:blue">Youkun Shi</span>, Fengyu Liu, Xin Tan, Min Yang.   
   In *IEEE Transactions on Information Forensics and Security (TIFS)*, 2026.   
 
-1. `ACM CCS'26` **From Fix to Flaw: Understanding and Revealing Incomplete Patches for Link Following Vulnerabilities** [<span class="pdf">PDF</span>]()  
+1. `ACM CCS'26` **From Fix to Flaw: Understanding and Revealing Incomplete Patches for Link Following Vulnerabilities** [<span class="pdf">PDF</span>](/papers/LinkDiff-ccs26.pdf)  
   Bocheng Xiang, Yuan Zhang, Hao Huang, <span style="color:blue">Youkun Shi</span>.      
   In *Proceedings of the 33rd ACM Conference on Computer and Communications Security (CCS)*, November 2026.     
 
-1. `ACM CCS'26` **BACAgent: LLM-Powered Detection of Broken-Access-Control Vulnerabilities in Web Applications** [<span class="pdf">PDF</span>]()  
+1. `ACM CCS'26` **BACAgent: LLM-Powered Detection of Broken-Access-Control Vulnerabilities in Web Applications** [<span class="pdf">PDF</span>](/papers/BACAgent-ccs26.pdf)  
   Fengyu Liu, Yuan Zhang, Zheng Lou, Tian Chen, <span style="color:blue">Youkun Shi</span>, Jiarun Dai, Enhao Li, Guangyu Zhou, Zhongfu Su, Zequn Fang.  
   In *Proceedings of the 33rd ACM Conference on Computer and Communications Security (CCS)*, November 2026.     
 
