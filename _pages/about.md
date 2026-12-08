@@ -145,16 +145,7 @@ Moreover, Youkun Shi co-founded Whitzard, a CTF team at Fudan University, and se
   Fengyu Liu, Yuan Zhang, Tian Chen, <span style="color:blue">Youkun Shi</span>, Guangliang Yang, Zihan Lin, Min Yang, Junyao He, Qi Li.  
   In *Proceedings of the 46th IEEE Symposium on Security and Privacy (S&P)*, May 2025.    
 
-<script>
-(() => {
-  const selected = document.querySelector("#selected-publications + ol");
-  const other = document.querySelector("#other-publications + ol");
-
-  if (selected && other) {
-    other.start = selected.start + selected.children.length;
-  }
-})();
-</script>
+<script src="{{ '/assets/js/publications.js' | relative_url }}"></script>
 
 # 🎖 Honors and Awards
 - *2025*, Outstanding Doctoral Dissertation Award, ACM SIGWEB China (Top 2 nationwide)
