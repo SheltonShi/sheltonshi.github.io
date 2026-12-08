@@ -1,13 +1,11 @@
 (() => {
   const heading = document.getElementById("other-publications");
   const other = document.querySelector("#other-publications + ol");
-  const selected = document.querySelector("#selected-publications + ol");
 
   if (!heading || !other || heading.querySelector(".publication-years")) return;
 
-  if (selected) {
-    other.start = selected.start + selected.children.length;
-  }
+  // Native list numbering counts only the currently visible papers.
+  other.start = 1;
 
   function publicationYear(item) {
     const badge = item.querySelector("code");
@@ -19,11 +17,9 @@
     return dates ? dates[dates.length - 1] : null;
   }
 
-  const entries = Array.from(other.children).map((item, index) => {
-    // Keep each paper's overall number when preceding years are hidden.
-    item.value = other.start + index;
-    return { item, year: publicationYear(item) };
-  });
+  const entries = Array.from(other.children).map(item => ({
+    item, year: publicationYear(item)
+  }));
 
   // Leave the complete list readable if an entry has no recognizable year.
   if (!entries.length || entries.some(entry => !entry.year)) return;
@@ -67,7 +63,10 @@
       ? "Show all other publications"
       : "Show other publications from " + year);
     button.setAttribute("aria-controls", other.id);
-    button.addEventListener("click", () => selectYear(year));
+    button.addEventListener("click", () => {
+      const isActive = button.getAttribute("aria-pressed") === "true";
+      selectYear(isActive ? null : year);
+    });
     buttons.push(button);
     controls.appendChild(button);
   });
